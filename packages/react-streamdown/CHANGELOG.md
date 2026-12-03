@@ -1,5 +1,11 @@
 # @assistant-ui/react-streamdown
 
+## 0.3.24
+
+### Patch Changes
+
+- [#11053](https://github.com/assistant-ui/assistant-ui/pull/11053) [`c058a2d`](https://github.com/assistant-ui/assistant-ui/commit/c058a2d270eb1de13d7cf87361101fae9997be96) - chore: update dependencies ([@okisdev](https://github.com/okisdev))
+
 ## 0.3.23
 
 ### Patch Changes
